@@ -1,308 +1,303 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ISIDORA L.G.B. | Portafolio</title>
-    <style>
-        /* --- ESTILOS GENERALES --- */
-        :root {
-            --bg-color: #ffffff;
-            --text-color: #1a1a1a;
-            --accent-color: #ffd700;
-            --gray-light: #f4f4f4;
-            --meta-color: #666;
-        }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISIDORA L.G.B. | Portafolio</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --accent-color: #ffd700;
+            --gray-light: #f4f4f4;
+            --meta-color: #666;
+        }
 
-        body {
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
 
-        /* --- HEADER --- */
-        header {
-            text-align: center;
-            padding: 20px 20px;
-            border-bottom: 1px solid var(--gray-light);
-        }
+        /* --- HEADER --- */
+        header {
+            text-align: center;
+            padding: 20px 20px;
+            border-bottom: 1px solid var(--gray-light);
+        }
 
-        h1 { font-size: 1.5rem; letter-spacing: 2px; margin: 0; text-transform: uppercase; }
+        h1 { font-size: 1.5rem; letter-spacing: 2px; margin: 0; text-transform: uppercase; }
 
-        /* --- SECCIÓN SOBRE ELLA (IMPACTO VISUAL) --- */
-        .about-section {
-            max-width: 900px;
-            margin: 60px auto 80px auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: 1fr 2fr; /* Columna foto más chica, texto más grande */
-            gap: 50px;
-            align-items: center;
-        }
+        /* --- SECCIÓN SOBRE ELLA (IMPACTO VISUAL) --- */
+        .about-section {
+            max-width: 900px;
+            margin: 60px auto 80px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 2fr; /* Columna foto más chica, texto más grande */
+            gap: 50px;
+            align-items: center;
+        }
 
-        .about-photo img {
-            width: 100%;
-            height: auto;
-            border-radius: 8px; /* Bordes un poco redondeados */
-            box-shadow: 10px 10px 0px var(--accent-color); /* Sombra dura amarilla estilo arte */
-        }
+        .about-photo img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px; /* Bordes un poco redondeados */
+            box-shadow: 10px 10px 0px var(--accent-color); /* Sombra dura amarilla estilo arte */
+        }
 
-        .about-text h2 {
-            margin-top: 0;
-            text-transform: uppercase;
-            font-size: 1.8rem;
-            line-height: 1.2;
-            color: #000;
-            margin-bottom: 5px;
-        }
+        .about-text h2 {
+            margin-top: 0;
+            text-transform: uppercase;
+            font-size: 1.8rem;
+            line-height: 1.2;
+            color: #000;
+            margin-bottom: 5px;
+        }
 
-        .about-subtitle {
-            display: block;
-            font-weight: bold;
-            color: var(--meta-color);
-            margin-bottom: 20px;
-            font-size: 1rem;
-            letter-spacing: 1px;
-        }
+        .about-subtitle {
+            display: block;
+            font-weight: bold;
+            color: var(--meta-color);
+            margin-bottom: 20px;
+            font-size: 1rem;
+            letter-spacing: 1px;
+        }
 
-        .about-text p {
-            font-size: 1rem;
-            color: #444;
-            margin-bottom: 15px;
-            text-align: justify;
-        }
+        .about-text p {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
 
-        /* --- SEPARADOR --- */
-        .separator {
-            text-align: center;
-            margin: 60px 0;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            font-size: 0.8rem;
-            color: #ccc;
-        }
+        /* --- SEPARADOR --- */
+        .separator {
+            text-align: center;
+            margin: 60px 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            color: #ccc;
+        }
 
-        /* --- OBRA PRINCIPAL --- */
-        .project-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: 3fr 2fr;
-            gap: 40px;
-            align-items: start;
-        }
+        /* --- OBRA PRINCIPAL --- */
+        .project-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            gap: 40px;
+            align-items: start;
+        }
 
-        .main-image-wrapper { cursor: zoom-in; }
-        .main-image-wrapper img, .main-image-wrapper video {
-            width: 100%;
-            height: auto;
-            display: block;
-            border-radius: 4px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-        }
+        .main-image-wrapper { cursor: zoom-in; }
+        .main-image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
 
-        .project-info h2 { font-size: 2.2rem; margin-top: 0; margin-bottom: 10px; line-height: 1.2; }
-        .project-meta { color: var(--meta-color); font-weight: 500; margin-bottom: 25px; display: block; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; }
-        .project-description { font-size: 1.1rem; color: #333; white-space: pre-wrap; }
+        .project-info h2 { font-size: 2.2rem; margin-top: 0; margin-bottom: 10px; line-height: 1.2; }
+        .project-meta { color: var(--meta-color); font-weight: 500; margin-bottom: 25px; display: block; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; }
+        .project-description { font-size: 1.1rem; color: #333; white-space: pre-wrap; }
 
-        /* --- GALERÍA DETALLES --- */
-        .details-section { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
-        .details-title { text-align: center; text-transform: uppercase; letter-spacing: 2px; color: #999; margin-bottom: 30px; }
-        .details-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
-        
-        .detail-thumb { cursor: zoom-in; transition: opacity 0.3s; }
-        .detail-thumb:hover { opacity: 0.8; }
-        .detail-thumb img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; display: block; }
+        /* --- GALERÍA DETALLES --- */
+        .details-section { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+        .details-title { text-align: center; text-transform: uppercase; letter-spacing: 2px; color: #999; margin-bottom: 30px; }
+        .details-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+        
+        .detail-thumb { cursor: zoom-in; transition: opacity 0.3s; }
+        .detail-thumb:hover { opacity: 0.8; }
+        .detail-thumb img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; display: block; }
 
-        /* --- RESPONSIVE --- */
-        @media (max-width: 768px) {
-            .about-section { grid-template-columns: 1fr; text-align: center; gap: 30px;}
-            .about-photo img { max-width: 300px; margin: 0 auto; }
-            .project-container { grid-template-columns: 1fr; gap: 30px; }
-            .details-grid { grid-template-columns: repeat(2, 1fr); }
-            .about-text p { text-align: left; }
-        }
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .about-section { grid-template-columns: 1fr; text-align: center; gap: 30px;}
+            .about-photo img { max-width: 300px; margin: 0 auto; }
+            .project-container { grid-template-columns: 1fr; gap: 30px; }
+            .details-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-text p { text-align: left; }
+        }
 
-        /* --- LIGHTBOX --- */
-        #lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(255, 255, 255, 0.98); justify-content: center; align-items: center; cursor: zoom-out; padding: 20px; }
-        #lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
-    </style>
+        /* --- LIGHTBOX --- */
+        #lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(255, 255, 255, 0.98); justify-content: center; align-items: center; cursor: zoom-out; padding: 20px; }
+        #lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+    </style>
 </head>
 <body>
 
-    <header>
-        <h1>I_AMARILLA.ART</h1>
-    </header>
+    <header>
+        <h1>I_AMARILLA.ART</h1>
+    </header>
 
-    <div class="about-section">
-        <div class="about-photo">
-                        <img src="img/isidora-perfil.jpg" alt="Isidora Ladrón de Guevara">
-        </div>
-        <div class="about-text">
-            <h2>Isidora Paz Ladrón de Guevara Bravo</h2>
-            <span class="about-subtitle">ESTUDIANTE DE ARTE | PONTIFICIA UNIVERSIDAD CATÓLICA DE CHILE</span>
-            
-            <p>
-                Hola, soy Isidora. En mi formación artística en la UC he desarrollado un interés profundo por la tensión entre lo industrial y lo orgánico. Mi trabajo busca explorar cómo materiales rígidos —como el acero y el metal— pueden adquirir cualidades fluidas y sensibles a través de la intervención manual.
-            </p>
-            <p>
-                Me he enfocado en proyectos que van desde la pintura experimental hasta la escultura y la instalación, buscando siempre una armonía en la composición y una materialidad que hable por sí misma.
-            </p>
-            <p>
-                Creo en el arte como un proceso constante de transformación, donde herramientas como la soldadura y el repujado me permiten cuestionar la dureza de la materia para encontrar nuevas formas de expresión visual.
-            </p>
-        </div>
-    </div>
+    <div class="about-section">
+        <div class="about-photo">
+            <img src="img/Isidora/isifoto1.jpg.png" alt="Isidora Ladrón de Guevara">
+        </div>
+        <div class="about-text">
+            <h2>ISIDORA PAZ LADRÓN DE GUEVARA BRAVO</h2>
+            <span class="about-subtitle">ESTUDIANTE DE ARTE | PONTIFICIA UNIVERSIDAD CATÓLICA DE CHILE</span>
+            
+            <p>
+                Hola, soy Isidora. En mi formación artística en la UC he desarrollado un interés profundo por la tensión entre lo industrial y lo orgánico. Mi trabajo busca explorar cómo materiales rígidos —como el acero y el metal— pueden adquirir cualidades fluidas y sensibles a través de la intervención manual.
+            </p>
+            <p>
+                Me he enfocado en proyectos que van desde la pintura experimental hasta la escultura y la instalación, buscando siempre una armonía en la composición y una materialidad que hable por sí misma.
+            </p>
+            <p>
+                Creo en el arte como un proceso constante de transformación, donde herramientas como la soldadura y el repujado me permiten cuestionar la dureza de la materia para encontrar nuevas formas de expresión visual.
+            </p>
+        </div>
+    </div>
 
-    <div class="separator">★ ÚLTIMO PROYECTO ★</div>
+    <div class="separator">★ ÚLTIMO PROYECTO ★</div>
 
-    <div class="project-container">
-        <div class="main-image-wrapper" onclick="openLightbox(this)">
-            <img src="img/bolas/bolas5.jpg" alt="Escultura Principal">
-        </div>
+    <div class="project-container">
+        <div class="main-image-wrapper" onclick="openLightbox(this)">
+            <img src="img/bolas/bolas5.jpg" alt="Escultura Principal">
+        </div>
 
-        <div class="project-info">
-            <h2>Mis bolas con piercings</h2>
-            <span class="project-meta">Escultura en acero • 4to Semestre</span>
-            <p class="project-description">Escultura en acero hecha con repujado de acero anterior, más tubos curvados. Corté cada bola y soldé los tubos para lograr esta armonía circular en su composición.</p>
-        </div>
-    </div>
+        <div class="project-info">
+            <h2>Mis bolas con piercings</h2>
+            <span class="project-meta">Escultura en acero • 4to Semestre</span>
+            <p class="project-description">Escultura en acero hecha con repujado de acero anterior, más tubos curvados. Corté cada bola y soldé los tubos para lograr esta armonía circular en su composición.</p>
+        </div>
+    </div>
 
-    <div class="details-section">
-        <h3 class="details-title">Detalles del proceso</h3>
-        <div class="details-grid">
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolas/bolas1.jpg" alt="Detalle 1">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolas/bolas2.jpg" alt="Detalle 2">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolas/bolas3.jpg" alt="Detalle 3">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolas/bolas4.jpg" alt="Detalle 4">
-            </div>
-        </div>
-    </div> 
+    <div class="details-section">
+        <h3 class="details-title">Detalles del proceso</h3>
+        <div class="details-grid">
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolas/bolas1.jpg" alt="Detalle 1">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolas/bolas2.jpg" alt="Detalle 2">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolas/bolas3.jpg" alt="Detalle 3">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolas/bolas4.jpg" alt="Detalle 4">
+            </div>
+        </div>
+    </div> <div class="separator">★ PROYECTO 2: PROCESOS ALTERNATIVOS ★</div>
+
+    <div class="project-container">
+        <div class="main-image-wrapper" onclick="openLightbox(this)">
+            <img src="img/curcuma/curcuma7.jpg" alt="Grilla de Antotipias">
+        </div>
+
+        <div class="project-info">
+            <h2>Antotipias de Cúrcuma</h2>
+            <span class="project-meta">Fotografía experimental • Manos y Flores secas</span>
+            
+            <p class="project-description">Antotipias de curcuma, hechas a partir de transparencias de fotografías de manos de Alonso y mías, con flores secas que me ha dado en estos años ñaaau.</p>
+        </div>
+    </div>
+
+    <div class="details-section">
+        <h3 class="details-title">Detalles y proceso</h3>
+        <div class="details-grid">
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/curcuma/curcuma1.jpg" alt="Proceso Antotipia 1">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/curcuma/curcuma2.jpg" alt="Proceso Antotipia 2">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/curcuma/curcuma6.jpg" alt="Proceso Antotipia 3">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/curcuma/curcuma3.jpg" alt="Proceso Antotipia 4">
+            </div>
+        </div>
+    </div> <div class="separator">★ PROYECTO 3: VOLUMEN Y FUERZA ★</div>
+
+    <div class="project-container">
+        <div class="main-image-wrapper" onclick="openLightbox(this)">
+            <img src="img/bolasdeacero/bolasdeacero4.jpg" alt="Placa Repujada Frontal">
+        </div>
+
+        <div class="project-info">
+            <h2>Mis Bolas (Repujado)</h2>
+            <span class="project-meta">Acero Martillado • 50x50 cm</span>
+            
+            <p class="project-description">Placa de acero repujado con mucho esfuerzo y dedicación martillazo por martillazo.</p>
+        </div>
+    </div>
+
+    <div class="details-section">
+        <h3 class="details-title">Detalles de la textura</h3>
+        <div class="details-grid">
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolasdeacero/bolasdeacero3.jpg" alt="Detalle textura">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolasdeacero/bolasdeacero5.jpg" alt="Vista lateral">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolasdeacero/bolasdeacero2.jpg" alt="Vista frontal">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/bolasdeacero/bolasdeacero1.jpg" alt="Vista general">
+            </div>
+        </div>
     
-    <div class="separator">★ PROYECTO 2: PROCESOS ALTERNATIVOS ★</div>
+    <div <div class="separator">★ PROYECTO 4: IMAGEN EN MOVIMIENTO ★</div>
 
-    <div class="project-container">
-        <div class="main-image-wrapper" onclick="openLightbox(this)">
-            <img src="img/curcuma/curcuma7.jpg" alt="Grilla de Antotipias">
-        </div>
+    <div class="project-container">
+        <div class="main-image-wrapper">
+            <video width="100%" autoplay loop muted playsinline style="border-radius: 4px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <source src="img/gib/gifvideo.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+        </div>
 
-        <div class="project-info">
-            <h2>Antotipias de Cúrcuma</h2>
-            <span class="project-meta">Fotografía experimental • Manos y Flores secas</span>
-            
-            <p class="project-description">Antotipias de curcuma, hechas a partir de transparencias de fotografías de manos de Alonso y mías, con flores secas que me ha dado en estos años ñaaau.</p>
-        </div>
-    </div>
+        <div class="project-info">
+            <h2>Animación: Registro Solar</h2>
+            <span class="project-meta">Líquido Fotosensible • Exposición al Sol • Photoshop</span>
+            
+            <p class="project-description">Animación construida cuadro a cuadro a partir de registros individuales. La técnica utiliza un líquido fotosensible sobre la tela; se coloca una transparencia con la imagen y se expone directamente al sol para "grabar" la foto. Finalmente, cada resultado fue digitalizado y animado en Photoshop.</p>
+        </div>
+    </div>
 
-    <div class="details-section">
-        <h3 class="details-title">Detalles y proceso</h3>
-        <div class="details-grid">
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/curcuma/curcuma1.jpg" alt="Proceso Antotipia 1">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/curcuma/curcuma2.jpg" alt="Proceso Antotipia 2">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/curcuma/curcuma6.jpg" alt="Proceso Antotipia 3">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/curcuma/curcuma3.jpg" alt="Proceso Antotipia 4">
-            </div>
-        </div>
-    </div> 
+    <div class="details-section">
+        <h3 class="details-title">Pruebas de impresión estática</h3>
+        <div class="details-grid">
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/gib/gib.jpg" alt="Detalle impresión violeta">
+            </div>
+            <div class="detail-thumb" onclick="openLightbox(this)">
+                <img src="img/gib/gib2.jpg" alt="Muestrario de colores">
+            </div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
     
-    <div class="separator">★ PROYECTO 3: VOLUMEN Y FUERZA ★</div>
+    <div id="lightbox" onclick="this.style.display='none'">
+        <img id="lightbox-img" src="">
+    </div>
 
-    <div class="project-container">
-        <div class="main-image-wrapper" onclick="openLightbox(this)">
-            <img src="img/bolasdeacero/bolasdeacero4.jpg" alt="Placa Repujada Frontal">
-        </div>
-
-        <div class="project-info">
-            <h2>Mis Bolas (Repujado)</h2>
-            <span class="project-meta">Acero Martillado • 50x50 cm</span>
-            
-            <p class="project-description">Placa de acero repujado con mucho esfuerzo y dedicación martillazo por martillazo.</p>
-        </div>
-    </div>
-
-    <div class="details-section">
-        <h3 class="details-title">Detalles de la textura</h3>
-        <div class="details-grid">
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolasdeacero/bolasdeacero3.jpg" alt="Detalle textura">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolasdeacero/bolasdeacero5.jpg" alt="Vista lateral">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolasdeacero/bolasdeacero2.jpg" alt="Vista frontal">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/bolasdeacero/bolasdeacero1.jpg" alt="Vista general">
-            </div>
-        </div>
-    </div>
-    
-        <div class="separator">★ PROYECTO 4: IMAGEN EN MOVIMIENTO ★</div>
-
-    <div class="project-container">
-        <div class="main-image-wrapper">
-                        <video width="100%" autoplay loop muted playsinline poster="img/gib/gib.jpg" style="border-radius: 4px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
-                <source src="img/gib/gifvideo.mp4" type="video/mp4">
-                Tu navegador no soporta videos HTML5.
-            </video>
-        </div>
-
-        <div class="project-info">
-            <h2>Animación: Registro Solar</h2>
-            <span class="project-meta">Líquido Fotosensible • Exposición al Sol • Photoshop</span>
-            
-            <p class="project-description">Animación construida cuadro a cuadro a partir de registros individuales. La técnica utiliza un líquido fotosensible sobre la tela; se coloca una transparencia con la imagen y se expone directamente al sol para "grabar" la foto. Finalmente, cada resultado fue digitalizado y animado en Photoshop.</p>
-        </div>
-    </div>
-
-    <div class="details-section">
-        <h3 class="details-title">Pruebas de impresión estática</h3>
-        <div class="details-grid">
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/gib/gib.jpg" alt="Detalle impresión violeta">
-            </div>
-            <div class="detail-thumb" onclick="openLightbox(this)">
-                <img src="img/gib/gib2.jpg" alt="Muestrario de colores">
-            </div>
-            <div></div>
-            <div></div>
-        </div>
-    </div>
-    
-    <div id="lightbox" onclick="this.style.display='none'">
-        <img id="lightbox-img" src="">
-    </div>
-
-    <script>
-        function openLightbox(element) {
-            const imgElement = element.querySelector('img');
-            if (imgElement) {
-                const lightbox = document.getElementById('lightbox');
-                const lightboxImg = document.getElementById('lightbox-img');
-                lightboxImg.src = imgElement.src;
-                lightbox.style.display = 'flex';
-            }
-        }
-    </script>
+    <script>
+        function openLightbox(element) {
+            const imgElement = element.querySelector('img');
+            if (imgElement) {
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImg = document.getElementById('lightbox-img');
+                lightboxImg.src = imgElement.src;
+                lightbox.style.display = 'flex';
+            }
+        }
+    </script>
 
 </body>
 </html>
